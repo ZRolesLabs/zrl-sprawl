@@ -12,7 +12,7 @@ try {
   const ZSS = window.ZSS = { S, ready: true, info: S.info };
   console.log('ZSS ' + JSON.stringify(S.info));
   if (Q.has('step')) { const act = window.ZLogoAct ? ZLogoAct(S, cv, { split: qn('split', 0), cssW: qn('cssw', 0), act: qn('act', -1), hull: qn('hull', 0) }) : null, px = new Uint8Array(4); let lt = null; ZSS.frame = t => { const dt = lt == null ? 0 : t - lt; lt = t; S.render(t, { scale: qn('scale', 1), msaa: qn('msaa', 4), overlay: act ? tt => act.draw(tt, dt) : null }); S.gl.readPixels(0, 0, 1, 1, S.gl.RGBA, S.gl.UNSIGNED_BYTE, px); return 1; }; ZSS.frame(0); return; }
-  if (MODE === 'film') { const scale = qn('ss', 1), msaa = qn('msaa', 4); const px = new Uint8Array(4); ZSS.frame = t => { const a = performance.now(); S.render(t, { scale, msaa, rain: qn('rain', .7), grain: qn('grain', .004) }); S.gl.readPixels(0, 0, 1, 1, S.gl.RGBA, S.gl.UNSIGNED_BYTE, px); return performance.now() - a; }; ZSS.frame(qn('t', 0)); return; }
+  if (MODE === 'film') { const scale = qn('ss', 1), msaa = qn('msaa', 4); const px = new Uint8Array(4); ZSS.frame = (t, jit) => { const a = performance.now(); S.render(t, { scale, msaa, jit, rain: qn('rain', .7), grain: qn('grain', .004) }); S.gl.readPixels(0, 0, 1, 1, S.gl.RGBA, S.gl.UNSIGNED_BYTE, px); return performance.now() - a; }; ZSS.frame(qn('t', 0)); return; }
   /* live: real time with a resolution governor so a small GPU stays smooth */
   /* the desktop flight (the TV film, live across both monitors) is mode=pc with T=150&world=60&logo=0&rain=.7&grain=.004 */
   let scale = qn('scale', 1), ema = 16, last = performance.now(), t0 = last, lastAdj = last; const fixed = Q.has('scale'), msaa = qn('msaa', 4), cap = qn('fps', 60), half = MODE === 'pc' && qn('world', 30) < 59;

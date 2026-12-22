@@ -11,11 +11,11 @@ It's an ordinary Android screensaver app. Eversolo streamers run Android, and Ev
 
 - **Tested on:** Eversolo DMP-T8, firmware 1.6.15 (2160×1080 touch screen).
 - **Probably works on:** other Eversolo streamers with an Android screen and the same web installer. We haven't tried them. If you do, [tell us how it went](https://github.com/ZRolesLabs/zrl-sprawl/issues).
-- **Size:** about 165 MB, almost all of it the film.
+- **Size:** about 155 MB, almost all of it the film. Keep it under about 165 MB: the DMP-T8's installer page silently drops bigger apps.
 
 ## What you'll see
 
-A 150-second flight through a rainy neon city that loops without a seam. The billboards are for businesses that don't exist (and a few ZRolesLabs projects).
+A slow 5-minute flight through a rainy neon city that loops without a seam. The billboards are for businesses that don't exist (and a few ZRolesLabs projects).
 
 | | |
 |---|---|
@@ -26,7 +26,7 @@ A 150-second flight through a rainy neon city that loops without a seam. The bil
 
 **You need:** the streamer switched on and awake (not in standby), and a computer on the same home network.
 
-1. **Download** [`zrl-sprawl-eversolo.apk`](https://github.com/ZRolesLabs/zrl-sprawl/releases/download/eversolo-v1.0.0/zrl-sprawl-eversolo.apk) onto the computer.
+1. **Download** [`zrl-sprawl-eversolo.apk`](https://github.com/ZRolesLabs/zrl-sprawl/releases/download/eversolo-v2.6.3/zrl-sprawl-eversolo.apk) onto the computer.
 2. **Find the streamer's IP address.** It's in the streamer's network settings, and your router's list of devices shows it too. It looks like `192.168.1.50`.
 3. **Open Eversolo's installer page.** In the computer's web browser, go to `http://<the streamer's IP>:18888`, for example `http://192.168.1.50:18888`. This page is part of Eversolo's firmware; it's the one their "third-party input method" tutorial uses.
 4. **Upload the APK.** Pick `zrl-sprawl-eversolo.apk` on that page and send it. The streamer installs it by itself. Give it 30 seconds or so; the page doesn't say when it's done.
@@ -54,7 +54,7 @@ Open the **ZRL Screensaver** tile, tap **CHOOSE SCREENSAVER**, and pick the Ever
   - The app's code is in this folder, and GitHub Actions builds it from source on every change ([the workflow](../.github/workflows/eversolo.yml)).
   - The film is rendered from the same `sprawl/` engine as the Windows screensaver, by [`film/render.sh`](film/render.sh).
   - Each release lists the APK's SHA-256. The release APK is signed with the ZRolesLabs key, so its signature won't match a copy you build yourself.
-- **The film is a loop.** It's 150 seconds long and loops seamlessly. Unlike the Windows version, it's a video, not drawn live, so the streamer's processor doesn't work hard.
+- **The film is a loop.** It's 5 minutes long and loops seamlessly. The version (v2.6.3) shows on a small teal sign early in the loop. Unlike the Windows version, it's a video, not drawn live, so the streamer's processor doesn't work hard.
 - **Wide screens trim a little.** The film is 16:9. On the DMP-T8's 2:1 screen it fills the width and trims a sliver off the top and bottom, so nothing is stretched.
 
 ## Let an AI help
