@@ -37,6 +37,10 @@ A slow 5-minute flight through a rainy neon city that loops without a seam. The 
 
 **No computer handy?** Copy the APK to a USB stick, plug it into the streamer, and open it with the streamer's file manager. If the file manager only shows music, turn off its "music files only" option in Settings.
 
+### Updating from 1.0.0
+
+Version 2.6.3 is signed with a new ZRolesLabs key, so Android won't install it over 1.0.0. Remove 1.0.0 first (see below), then install 2.6.3 as above and pick **ZRL Sprawl** in the screensaver list again. Later versions will update in place.
+
 ### Remove it
 
 Open the **ZRL Screensaver** tile, tap **CHOOSE SCREENSAVER**, and pick the Eversolo screensaver again. Then press and hold the **ZRL Screensaver** tile in the Apps screen and uninstall it. Nothing else is left behind.
