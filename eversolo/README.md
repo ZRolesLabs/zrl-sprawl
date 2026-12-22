@@ -9,7 +9,7 @@ It's an ordinary Android screensaver app. Eversolo streamers run Android, and Ev
 ![The flight on a DMP-T8-style screen (illustration)](docs/eversolo-on-the-player.jpg)
 <sub>Illustration: a real frame of the film on a DMP-T8-style front panel.</sub>
 
-- **Tested on:** Eversolo DMP-T8, firmware 1.6.15 (2160×1080 touch screen).
+- **Tested on:** Eversolo DMP-T8 (2160×1080 touch screen).
 - **Probably works on:** other Eversolo streamers with an Android screen and the same web installer. We haven't tried them. If you do, [tell us how it went](https://github.com/ZRolesLabs/zrl-sprawl/issues).
 - **Size:** about 155 MB, almost all of it the film. Keep it under about 165 MB: the DMP-T8's installer page silently drops bigger apps.
 
